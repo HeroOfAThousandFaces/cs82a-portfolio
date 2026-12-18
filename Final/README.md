@@ -38,8 +38,10 @@ Do AI copyright infringement lawsuits differ significantly from non-copyright AI
 **Settlement Opacity:** Cases marked 'resolved' or 'ended' include confidential settlements, dismissals, and partial rulings, which all carry significantly different legal meanings.
 
 ## Reproduction
-** This repository's contents can be cloned and its results replicated with 'pandas', 'numpy', 'seaborn', 'matplotlib', 'scipy', and scikit-learn' installed.
-** Open 'FinalProject.ipynb' and run cells from top-to-bottom.
-** 'ai-lawsuits.csv' is included in this folder
+This repository's contents can be cloned and its results replicated with 'pandas', 'numpy', 'seaborn', 'matplotlib', 'scipy', and scikit-learn' installed.
+
+Open 'FinalProject.ipynb' and run cells from top-to-bottom.
+
+* 'ai-lawsuits.csv' is included in this folder
 
 
